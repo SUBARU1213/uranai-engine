@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uranai-engine"
+version = "0.1.0"
+description = "Japanese divination calendar engine: Four Pillars (BaZi), Nine Star Ki, and Sukuyo"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["ephem>=4.1", "lunarcalendar>=0.0.9"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["uranai_engine"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
